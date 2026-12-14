@@ -1,0 +1,21 @@
+{
+  "source": "adzuna",
+  "llm_provider": "gemini",
+  "api_calls_used": 0,
+  "cache_hits": 2,
+  "fetch_attempts": 1,
+  "questions_asked": [
+    "What specific type of engineer are you looking for, such as Backend, Data, or Civil?",
+    "What seniority level are you targeting, such as junior, mid-level, or senior?"
+  ],
+  "answers_given": {
+    "What specific type of engineer are you looking for, such as Backend, Data, or Civil?": "Backend Engineer",
+    "What seniority level are you targeting, such as junior, mid-level, or senior?": "mid-level"
+  },
+  "broadening_notes": [],
+  "assumptions": [
+    "27 of the salaries are Adzuna predictions rather than employer disclosed figures, so treat the salary range as an estimate.",
+    "Adzuna returns short description snippets, so skill shares are lower bounds: a skill missing from a snippet may still be required in the full posting."
+  ],
+  "errors": []
+}

@@ -1,0 +1,216 @@
+{
+  "request": "Engineer in Texas",
+  "role": "Backend Engineer",
+  "location": "Texas",
+  "seniority": "mid-level",
+  "summary": "A recent analysis of the talent market for engineers in Texas reveals a total of 37 active postings across 23 distinct companies, with Elastic leading hiring with 9 openings and Austin, Travis County as the top location with 8 postings. Salary data is available for 37 postings, of which 27 are Adzuna predictions, meaning the salary figures are directional only and we do not recommend benchmarking offers against them. The recorded salaries range from a minimum annual of USD 20,800 to a maximum annual of USD 520,000, with a median annual of USD 134,734.81. Top requested skills in this market include Java appearing in 10.8 percent of postings, followed by Python and REST APIs at 8.1 percent each.",
+  "stats": {
+    "total_postings": 37,
+    "batches_processed": 1,
+    "batch_size": 50,
+    "currency": "USD",
+    "salary_disclosed_count": 37,
+    "salary_predicted_count": 27,
+    "salary_disclosure_pct": 100.0,
+    "salary_converted_count": 0,
+    "top_skills": [
+      {
+        "skill": "Java",
+        "count": 4,
+        "share_pct": 10.8
+      },
+      {
+        "skill": "Python",
+        "count": 3,
+        "share_pct": 8.1
+      },
+      {
+        "skill": "REST APIs",
+        "count": 3,
+        "share_pct": 8.1
+      },
+      {
+        "skill": "SQL",
+        "count": 2,
+        "share_pct": 5.4
+      },
+      {
+        "skill": "TypeScript",
+        "count": 2,
+        "share_pct": 5.4
+      },
+      {
+        "skill": "Angular",
+        "count": 2,
+        "share_pct": 5.4
+      },
+      {
+        "skill": "JavaScript",
+        "count": 2,
+        "share_pct": 5.4
+      },
+      {
+        "skill": "LLM",
+        "count": 1,
+        "share_pct": 2.7
+      },
+      {
+        "skill": "Jira",
+        "count": 1,
+        "share_pct": 2.7
+      },
+      {
+        "skill": "React",
+        "count": 1,
+        "share_pct": 2.7
+      },
+      {
+        "skill": "Git",
+        "count": 1,
+        "share_pct": 2.7
+      },
+      {
+        "skill": "CSS",
+        "count": 1,
+        "share_pct": 2.7
+      }
+    ],
+    "distinct_companies": 23,
+    "top_companies": [
+      {
+        "company": "Elastic",
+        "count": 9
+      },
+      {
+        "company": "Visa",
+        "count": 4
+      },
+      {
+        "company": "Cisco",
+        "count": 3
+      },
+      {
+        "company": "Care.com",
+        "count": 2
+      },
+      {
+        "company": "Vay",
+        "count": 1
+      },
+      {
+        "company": "AT&T",
+        "count": 1
+      },
+      {
+        "company": "Caterpillar, Inc.",
+        "count": 1
+      },
+      {
+        "company": "Q2 Software",
+        "count": 1
+      }
+    ],
+    "top_locations": [
+      {
+        "location": "Austin, Travis County",
+        "count": 8
+      },
+      {
+        "location": "Highland Park, Dallas",
+        "count": 4
+      },
+      {
+        "location": "Bee Cave, Travis County",
+        "count": 4
+      },
+      {
+        "location": "Dallas, Texas",
+        "count": 3
+      },
+      {
+        "location": "Irving, Dallas",
+        "count": 3
+      },
+      {
+        "location": "Tarrytown, Travis County",
+        "count": 3
+      },
+      {
+        "location": "Trammells, Harris County",
+        "count": 3
+      },
+      {
+        "location": "Dessau, Travis County",
+        "count": 2
+      }
+    ],
+    "salary_median_annual": 134734.81,
+    "salary_p25_annual": 112581.91,
+    "salary_p75_annual": 173350.0,
+    "salary_min_annual": 20800.0,
+    "salary_max_annual": 520000.0
+  },
+  "insights": [
+    {
+      "text": "37 relevant postings across 23 companies in the sample.",
+      "confidence": "Medium",
+      "posting_count": 37
+    },
+    {
+      "text": "Median annual pay is USD 134,735, with the middle 50 percent between USD 112,582 and USD 173,350, based on 37 postings with salary data (100.0% of the sample).",
+      "confidence": "Medium",
+      "posting_count": 37
+    },
+    {
+      "text": "Java appears in 4 of 37 postings (10.8%).",
+      "confidence": "Medium",
+      "posting_count": 37
+    },
+    {
+      "text": "Python appears in 3 of 37 postings (8.1%).",
+      "confidence": "Medium",
+      "posting_count": 37
+    },
+    {
+      "text": "REST APIs appears in 3 of 37 postings (8.1%).",
+      "confidence": "Medium",
+      "posting_count": 37
+    },
+    {
+      "text": "Elastic is the most active hirer in the sample with 9 postings.",
+      "confidence": "Medium",
+      "posting_count": 37
+    }
+  ],
+  "recommendations": [
+    "Focus sourcing efforts on top hiring hubs like Austin, Travis County and Highland Park, Dallas to capture the highest density of engineering opportunities.",
+    "Target candidates with strong proficiencies in Java, Python, and REST APIs, as these are the most in-demand skills in the current market.",
+    "Avoid using the provided salary figures for formal compensation benchmarking since 27 of the 37 available salary figures are Adzuna predictions.",
+    "Engage with top active employers such as Elastic and Visa to understand their competitive positioning and talent acquisition strategies."
+  ],
+  "hiring_outlook": {
+    "label": "Moderate demand",
+    "rationale": "The market shows moderate activity across 37 postings with a diverse set of top hiring companies and locations, providing a stable foundation for engineering talent acquisition. However, because the majority of the available salary data consists of platform predictions, compensation planning should rely on primary market surveys rather than direct posting benchmarks."
+  },
+  "run_notes": {
+    "source": "adzuna",
+    "llm_provider": "gemini",
+    "api_calls_used": 0,
+    "cache_hits": 2,
+    "fetch_attempts": 1,
+    "questions_asked": [
+      "What specific type of engineer are you looking for, such as Backend, Data, or Civil?",
+      "What seniority level are you targeting, such as junior, mid-level, or senior?"
+    ],
+    "answers_given": {
+      "What specific type of engineer are you looking for, such as Backend, Data, or Civil?": "Backend Engineer",
+      "What seniority level are you targeting, such as junior, mid-level, or senior?": "mid-level"
+    },
+    "broadening_notes": [],
+    "assumptions": [
+      "27 of the salaries are Adzuna predictions rather than employer disclosed figures, so treat the salary range as an estimate.",
+      "Adzuna returns short description snippets, so skill shares are lower bounds: a skill missing from a snippet may still be required in the full posting."
+    ],
+    "errors": []
+  }
+}

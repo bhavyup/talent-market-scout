@@ -1,0 +1,204 @@
+{
+  "request": "Data Analyst in Bangalore, mid-level, hybrid",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "seniority": "mid-level",
+  "summary": "This talent market brief analyzes mid-level hybrid Data Analyst roles in Bangalore based on a total of 66 postings across 53 distinct companies. Only 2 postings disclosed pay, which accounts for 3.0 percent of the total, meaning the salary figures are directional only and do not recommend benchmarking offers against them. Top hiring companies include Natwest Group with 6 postings and Amazon with 4 postings, while the leading required skills are ETL appearing in 12.1 percent of postings and SQL in 9.1 percent.",
+  "stats": {
+    "total_postings": 66,
+    "batches_processed": 2,
+    "batch_size": 50,
+    "currency": "INR",
+    "salary_disclosed_count": 2,
+    "salary_predicted_count": 0,
+    "salary_disclosure_pct": 3.0,
+    "salary_converted_count": 0,
+    "top_skills": [
+      {
+        "skill": "ETL",
+        "count": 8,
+        "share_pct": 12.1
+      },
+      {
+        "skill": "SQL",
+        "count": 6,
+        "share_pct": 9.1
+      },
+      {
+        "skill": "Python",
+        "count": 4,
+        "share_pct": 6.1
+      },
+      {
+        "skill": "Spark",
+        "count": 4,
+        "share_pct": 6.1
+      },
+      {
+        "skill": "AWS",
+        "count": 2,
+        "share_pct": 3.0
+      },
+      {
+        "skill": "Power BI",
+        "count": 2,
+        "share_pct": 3.0
+      },
+      {
+        "skill": "Machine Learning",
+        "count": 2,
+        "share_pct": 3.0
+      },
+      {
+        "skill": "Databricks",
+        "count": 2,
+        "share_pct": 3.0
+      },
+      {
+        "skill": "Informatica",
+        "count": 2,
+        "share_pct": 3.0
+      },
+      {
+        "skill": "SAS",
+        "count": 1,
+        "share_pct": 1.5
+      },
+      {
+        "skill": "Salesforce",
+        "count": 1,
+        "share_pct": 1.5
+      },
+      {
+        "skill": "Quantexa",
+        "count": 1,
+        "share_pct": 1.5
+      }
+    ],
+    "distinct_companies": 53,
+    "top_companies": [
+      {
+        "company": "Natwest Group",
+        "count": 6
+      },
+      {
+        "company": "Amazon",
+        "count": 4
+      },
+      {
+        "company": "TE Connectivity",
+        "count": 3
+      },
+      {
+        "company": "BlackRock",
+        "count": 2
+      },
+      {
+        "company": "MiQ",
+        "count": 2
+      },
+      {
+        "company": "Novo Nordisk",
+        "count": 2
+      },
+      {
+        "company": "Target",
+        "count": 1
+      },
+      {
+        "company": "Cisco",
+        "count": 1
+      }
+    ],
+    "top_locations": [
+      {
+        "location": "Bangalore, Karnataka",
+        "count": 58
+      },
+      {
+        "location": "Richmond Town, Bangalore",
+        "count": 4
+      },
+      {
+        "location": "Koramangala, Bangalore",
+        "count": 1
+      },
+      {
+        "location": "Ramakrishna Hegde Nagar, Bangalore",
+        "count": 1
+      },
+      {
+        "location": "Adugodi, Bangalore",
+        "count": 1
+      },
+      {
+        "location": "Immedihalli, Bangalore",
+        "count": 1
+      }
+    ],
+    "salary_median_annual": 1700000.0,
+    "salary_p25_annual": 1575000.0,
+    "salary_p75_annual": 1825000.0,
+    "salary_min_annual": 1450000.0,
+    "salary_max_annual": 1950000.0
+  },
+  "insights": [
+    {
+      "text": "66 relevant postings across 53 companies in the sample.",
+      "confidence": "High",
+      "posting_count": 66
+    },
+    {
+      "text": "Median annual pay is INR 1,700,000, with the middle 50 percent between INR 1,575,000 and INR 1,825,000, based on 2 postings with salary data (3.0% of the sample).",
+      "confidence": "Low",
+      "posting_count": 2
+    },
+    {
+      "text": "ETL appears in 8 of 66 postings (12.1%).",
+      "confidence": "High",
+      "posting_count": 66
+    },
+    {
+      "text": "SQL appears in 6 of 66 postings (9.1%).",
+      "confidence": "High",
+      "posting_count": 66
+    },
+    {
+      "text": "Python appears in 4 of 66 postings (6.1%).",
+      "confidence": "High",
+      "posting_count": 66
+    },
+    {
+      "text": "Natwest Group is the most active hirer in the sample with 6 postings.",
+      "confidence": "High",
+      "posting_count": 66
+    }
+  ],
+  "recommendations": [
+    "Focus candidate screening on top technical competencies such as ETL, SQL, Python, and Spark.",
+    "Do not benchmark compensation offers against the salary figures, as fewer than 20 postings disclosed pay and those available are directional only.",
+    "Target sourcing efforts around major hiring organizations in the market like Natwest Group and Amazon.",
+    "Tailor hybrid role requirements to candidate pools concentrated in Bangalore, Karnataka."
+  ],
+  "hiring_outlook": {
+    "label": "Strong demand",
+    "rationale": "With a total of 66 postings driven by 53 distinct companies, the market shows healthy demand for mid-level hybrid Data Analysts in Bangalore. However, low salary transparency with only 2 disclosures requires caution when structuring compensation packages."
+  },
+  "run_notes": {
+    "source": "adzuna",
+    "llm_provider": "gemini",
+    "api_calls_used": 0,
+    "cache_hits": 4,
+    "fetch_attempts": 2,
+    "questions_asked": [],
+    "answers_given": {},
+    "broadening_notes": [
+      "Retry 1: dropped the seniority filter and added broader title variants ['Data Analyst', 'Senior Data Analyst', 'Business Data Analyst', 'Business Intelligence Analyst', 'Data Reporting Analyst', 'Analytics Specialist', 'Analyst']."
+    ],
+    "assumptions": [
+      "Seniority filter (mid-level) dropped while broadening.",
+      "Adzuna returns short description snippets, so skill shares are lower bounds: a skill missing from a snippet may still be required in the full posting."
+    ],
+    "errors": []
+  }
+}

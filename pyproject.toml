@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "talent-market-scout"
+version = "0.1.0"
+description = "LangGraph agent that scouts a talent market and writes a structured hiring brief"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2,<2.0",
+    "langchain-core>=0.3,<2.0",
+    "langchain-google-genai>=2.0,<5.0",
+    "pydantic>=2.7,<3.0",
+    "httpx>=0.27,<1.0",
+    "python-dotenv>=1.0,<2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<10.0"]
+
+[project.scripts]
+talent-market-scout = "scout.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

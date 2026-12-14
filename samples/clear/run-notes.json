@@ -1,0 +1,17 @@
+{
+  "source": "adzuna",
+  "llm_provider": "gemini",
+  "api_calls_used": 0,
+  "cache_hits": 4,
+  "fetch_attempts": 2,
+  "questions_asked": [],
+  "answers_given": {},
+  "broadening_notes": [
+    "Retry 1: dropped the seniority filter and added broader title variants ['Data Analyst', 'Senior Data Analyst', 'Business Data Analyst', 'Business Intelligence Analyst', 'Data Reporting Analyst', 'Analytics Specialist', 'Analyst']."
+  ],
+  "assumptions": [
+    "Seniority filter (mid-level) dropped while broadening.",
+    "Adzuna returns short description snippets, so skill shares are lower bounds: a skill missing from a snippet may still be required in the full posting."
+  ],
+  "errors": []
+}
